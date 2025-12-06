@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speech-to-Text Pad</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎤</text></svg>">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container">
+        <h1>🎤 Speech-to-Text Pad</h1>
+        <p class="subtitle">Click "Start Listening" and speak to convert your voice to text</p>
+
+        <div id="unsupported" class="unsupported" style="display: none;">
+            ⚠️ Speech recognition is not supported in your browser. Please try Chrome, Edge, or Safari.
+        </div>
+
+        <div class="controls">
+            <button class="start-btn" id="startBtn">
+                <span>🎤</span>
+                <span>Start Listening</span>
+            </button>
+            <button class="stop-btn" id="stopBtn" disabled>
+                <span>⏹️</span>
+                <span>Stop Listening</span>
+            </button>
+        </div>
+
+        <div class="status idle" id="status">Ready to listen</div>
+
+        <textarea id="textarea" placeholder="Your speech will appear here..."></textarea>
+
+        <div class="save-section">
+            <button class="save-btn" id="saveBtn" disabled>
+                <span>💾</span>
+                <span>Save Note</span>
+            </button>
+            <button class="clear-btn" id="clearBtn">
+                <span>🗑️</span>
+                <span>Clear Text</span>
+            </button>
+        </div>
+
+        <div class="notes-section">
+            <div class="notes-header">
+                <h2>📝 Saved Notes</h2>
+                <button class="clear-all-btn" id="clearAllBtn" style="display: none;">Clear All</button>
+            </div>
+            <div class="notes-list" id="notesList">
+                <div class="empty-state">No saved notes yet. Start speaking and save your first note!</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
